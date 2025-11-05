@@ -1,0 +1,22 @@
+=======================================================
+EMNIST Classification Program Started at Fri Oct 31 10:50:38 2025
+Log Output: D:\ATS_MACHINE_VISION_HAFSYAH_4212301073\output\evaluation_log.txt
+=======================================================
+Loading and performing balanced data sampling...
+Final total samples: 13000 (26 classes)
+
+---------- MODE 2: FINAL LOOCV EVALUATION ----------
+
+[HOG] Feature extraction: Orient=9, PPC=(8, 8), CPB=(2, 2)...
+HOG feature dimension: (13000, 144)
+
+[LOOCV] Starting FINAL LOOCV (Kernel=linear, C=10.0)...
+WARNING: LOOCV on 13000 samples will take a LONG time (hours/days).
+
+--- FINAL LOOCV Evaluation Metrics ---
+Total LOOCV computation time: 4.53 hours
+LOOCV Accuracy: 80.71%
+
+[VISUALIZATION] Confusion Matrix saved to: D:\ATS_MACHINE_VISION_HAFSYAH_4212301073\output\loocv_matrix.png
+
+--- PROGRAM EXECUTION COMPLETE ---
